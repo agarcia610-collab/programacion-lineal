@@ -249,4 +249,6 @@ dependencies:
   - zipp=4.1.2=pyh5ded981_0
   - zlib-ng=2.3.3=hce19668_1
   - zstd=1.5.7=hb78ec9c_7
+  - pip:
+      - pulp==3.3.2
 prefix: /home/agarciaduarte/miniforge3/envs/programacion-lineal
